@@ -1,0 +1,20 @@
+{
+  "name": "react-native-pusher-beams-example",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "start": "react-native start",
+    "pods": "cd ios && pod install"
+  },
+  "dependencies": {
+    "react": ">=18",
+    "react-native": ">=0.73",
+    "react-native-pusher-beams": "link:.."
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-native": "^0.73.0",
+    "typescript": "^5.0.0"
+  }
+}

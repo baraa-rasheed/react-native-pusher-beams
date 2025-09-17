@@ -1,0 +1,13 @@
+import { NativeEventEmitter } from 'react-native';
+import type { SetUserOptions } from './types';
+export declare const BeamsEvents: NativeEventEmitter;
+export declare const start: (instanceId: string) => Promise<void>;
+export declare const registerForRemoteNotificationsIOS: () => Promise<boolean>;
+export declare const addDeviceInterest: (interest: string) => Promise<void>;
+export declare const removeDeviceInterest: (interest: string) => Promise<void>;
+export declare const setDeviceInterests: (interests: string[]) => Promise<void>;
+export declare const getDeviceInterests: () => Promise<string[]>;
+export declare const clearDeviceInterests: () => Promise<void>;
+export declare const setUser: (userId: string, options: SetUserOptions) => Promise<void>;
+export declare const clearAllState: () => Promise<void>;
+export type { NotificationEvent, SetUserOptions } from './types';

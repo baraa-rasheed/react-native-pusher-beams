@@ -1,0 +1,19 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  package="com.reactnativepusherbeams">
+
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+  <application>
+    <!-- Required by Beams: a Firebase Messaging Service -->
+    <service
+      android:name=".RNBeamsMessagingService"
+      android:exported="false">
+      <intent-filter>
+        <action android:name="com.google.firebase.MESSAGING_EVENT" />
+      </intent-filter>
+    </service>
+
+    <!-- Broadcast receiver for notification taps to open the app and emit events -->
+    <receiver android:name=".RNBeamsReceiver" android:exported="false"/>
+  </application>
+</manifest>

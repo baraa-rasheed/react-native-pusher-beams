@@ -1,0 +1,29 @@
+buildscript {
+  ext {
+    kotlin_version = '1.9.0'
+  }
+}
+
+apply plugin: 'com.android.library'
+apply plugin: 'org.jetbrains.kotlin.android'
+
+android {
+  namespace 'com.reactnativepusherbeams'
+  compileSdkVersion 34
+
+  defaultConfig {
+    minSdkVersion 23
+    targetSdkVersion 34
+    consumerProguardFiles 'consumer-rules.pro'
+  }
+}
+
+dependencies {
+  implementation 'com.facebook.react:react-android'
+  implementation 'org.jetbrains.kotlin:kotlin-stdlib:1.9.0'
+  // Pusher Beams Android SDK
+  implementation 'com.pusher:push-notifications-android:1.9.0'
+  // FCM (Beams uses this under the hood)
+  implementation platform('com.google.firebase:firebase-bom:32.8.1')
+  implementation 'com.google.firebase:firebase-messaging'
+}
